@@ -1,0 +1,120 @@
+/*variables*/
+
+@font-face {
+  font-family: "Young Serif";
+  src: url("../fonts/young-serif/YoungSerif-Regular.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url("../fonts/outfit/Outfit-VariableFont_wght.ttf");
+  font-weight: 400, 600, 700;
+}
+/*root talks about the root file and create variables*/
+:root {
+  --color-h3: hsl(332, 51%, 32%);
+  --color-h2: hsl(14, 45%, 36%);
+  --main-font-size: 16px;
+  --brand-color: hsl(30, 10%, 34%);
+  --bg-body: hsl(30, 54%, 90%);
+  --bg-container: hsl(0, 0%, 100%);
+  --ptime: hsl(330, 100%, 98%);
+  --color-line: hsl(30, 18%, 87%);
+  --font-text: "Outfit";
+  --font-heading: "Young Serif";
+  --color-h1: hsl(24, 5%, 18%);
+}
+
+html {
+  font-size: var(--main-font-size);
+}
+header img {
+  border-radius: 20px;
+}
+
+body {
+  color: var(--brand-color);
+  font-family: var(--font-text);
+  background-color: var(--bg-body);
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+/*container is the card*/
+.container {
+  max-width: 1440px;
+  min-width: 375px;
+  background-color: var(--bg-container);
+  width: 70%;
+  margin: auto;
+  padding: 2em;
+  border-radius: 20px;
+}
+.container1 ul li span {
+  font-weight: 600;
+}
+.ingredients {
+  border-bottom: 2px solid var(--color-line);
+}
+.instructions ol li span {
+  font-weight: 600;
+}
+.instructions {
+  border-bottom: 2px solid var(--color-line);
+}
+li::marker {
+  color: var(--color-h2);
+  font-weight: 600;
+}
+li {
+  padding-left: 2em;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+h1 {
+  color: var(--color-h1);
+}
+h3 {
+  color: var(--color-h3);
+}
+
+h2 {
+  color: var(--color-h2);
+}
+
+img {
+  max-width: 100%;
+  object-fit: cover;
+}
+.container1 {
+  border-radius: 20px;
+  padding: 20px;
+  background-color: var(--ptime);
+}
+section {
+  padding: 1em 0;
+}
+
+.nutrition table tr {
+  border-bottom: 2px solid var(--color-line); /* to give horizontal line in a table*/
+  display: flex;
+  justify-content: space-between;
+}
+/* spaces in between the rows*/
+.nutrition table tr td {
+  flex: 1;
+  padding: 12px;
+}
+table {
+  width: 100%;
+}
+/*to add colour to specific row*/
+.add {
+  color: var(--color-h2);
+  font-weight: 600;
+}
+tr:last-child td {
+  border-bottom: none;
+}
